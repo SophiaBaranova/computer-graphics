@@ -1,0 +1,275 @@
+{
+	"asset": {
+		"generator": "Khronos glTF Blender I/O v5.3.43",
+		"version": "2.0"
+	},
+	"scene": 0,
+	"scenes": [
+		{
+			"name": "Scene",
+			"nodes": [
+				0
+			]
+		}
+	],
+	"nodes": [
+		{
+			"mesh": 0,
+			"name": "fabric_03_08_Material.001_0"
+		}
+	],
+	"materials": [
+		{
+			"alphaMode": "BLEND",
+			"doubleSided": true,
+			"name": "Fabric",
+			"pbrMetallicRoughness": {
+				"baseColorTexture": {
+					"index": 0
+				}
+			}
+		},
+		{
+			"doubleSided": true,
+			"name": "Rod",
+			"pbrMetallicRoughness": {
+				"baseColorTexture": {
+					"index": 1
+				},
+				"metallicFactor": 0,
+				"roughnessFactor": 0.5
+			}
+		}
+	],
+	"meshes": [
+		{
+			"name": "fabric_03_08_Material.001_0",
+			"primitives": [
+				{
+					"attributes": {
+						"POSITION": 0,
+						"NORMAL": 1,
+						"TEXCOORD_0": 2,
+						"TEXCOORD_1": 3,
+						"TEXCOORD_2": 4
+					},
+					"indices": 5,
+					"material": 0
+				},
+				{
+					"attributes": {
+						"POSITION": 6,
+						"NORMAL": 7,
+						"TEXCOORD_0": 8,
+						"TEXCOORD_1": 9,
+						"TEXCOORD_2": 10
+					},
+					"indices": 11,
+					"material": 1
+				}
+			]
+		}
+	],
+	"textures": [
+		{
+			"sampler": 0,
+			"source": 0
+		},
+		{
+			"sampler": 0,
+			"source": 1
+		}
+	],
+	"images": [
+		{
+			"mimeType": "image/png",
+			"name": "Image_0",
+			"uri": "Image_0.png"
+		},
+		{
+			"mimeType": "image/jpeg",
+			"name": "dark_wood",
+			"uri": "dark_wood.jpg"
+		}
+	],
+	"accessors": [
+		{
+			"bufferView": 0,
+			"componentType": 5126,
+			"count": 8568,
+			"max": [
+				2.1757194995880127,
+				2.7800004482269287,
+				0.05969151854515076
+			],
+			"min": [
+				-2.1631641387939453,
+				3.5762786865234375e-07,
+				-0.05969151854515076
+			],
+			"type": "VEC3"
+		},
+		{
+			"bufferView": 1,
+			"componentType": 5126,
+			"count": 8568,
+			"type": "VEC3"
+		},
+		{
+			"bufferView": 2,
+			"componentType": 5126,
+			"count": 8568,
+			"type": "VEC2"
+		},
+		{
+			"bufferView": 3,
+			"componentType": 5126,
+			"count": 8568,
+			"type": "VEC2"
+		},
+		{
+			"bufferView": 4,
+			"componentType": 5126,
+			"count": 8568,
+			"type": "VEC2"
+		},
+		{
+			"bufferView": 5,
+			"componentType": 5123,
+			"count": 46308,
+			"type": "SCALAR"
+		},
+		{
+			"bufferView": 6,
+			"componentType": 5126,
+			"count": 396,
+			"max": [
+				2.2487430572509766,
+				2.7492434978485107,
+				0.03557530418038368
+			],
+			"min": [
+				-2.2487430572509766,
+				2.704249143600464,
+				-0.004944605752825737
+			],
+			"type": "VEC3"
+		},
+		{
+			"bufferView": 7,
+			"componentType": 5126,
+			"count": 396,
+			"type": "VEC3"
+		},
+		{
+			"bufferView": 8,
+			"componentType": 5126,
+			"count": 396,
+			"type": "VEC2"
+		},
+		{
+			"bufferView": 9,
+			"componentType": 5126,
+			"count": 396,
+			"type": "VEC2"
+		},
+		{
+			"bufferView": 10,
+			"componentType": 5126,
+			"count": 396,
+			"type": "VEC2"
+		},
+		{
+			"bufferView": 11,
+			"componentType": 5123,
+			"count": 1512,
+			"type": "SCALAR"
+		}
+	],
+	"bufferViews": [
+		{
+			"buffer": 0,
+			"byteLength": 102816,
+			"byteOffset": 0,
+			"target": 34962
+		},
+		{
+			"buffer": 0,
+			"byteLength": 102816,
+			"byteOffset": 102816,
+			"target": 34962
+		},
+		{
+			"buffer": 0,
+			"byteLength": 68544,
+			"byteOffset": 205632,
+			"target": 34962
+		},
+		{
+			"buffer": 0,
+			"byteLength": 68544,
+			"byteOffset": 274176,
+			"target": 34962
+		},
+		{
+			"buffer": 0,
+			"byteLength": 68544,
+			"byteOffset": 342720,
+			"target": 34962
+		},
+		{
+			"buffer": 0,
+			"byteLength": 92616,
+			"byteOffset": 411264,
+			"target": 34963
+		},
+		{
+			"buffer": 0,
+			"byteLength": 4752,
+			"byteOffset": 503880,
+			"target": 34962
+		},
+		{
+			"buffer": 0,
+			"byteLength": 4752,
+			"byteOffset": 508632,
+			"target": 34962
+		},
+		{
+			"buffer": 0,
+			"byteLength": 3168,
+			"byteOffset": 513384,
+			"target": 34962
+		},
+		{
+			"buffer": 0,
+			"byteLength": 3168,
+			"byteOffset": 516552,
+			"target": 34962
+		},
+		{
+			"buffer": 0,
+			"byteLength": 3168,
+			"byteOffset": 519720,
+			"target": 34962
+		},
+		{
+			"buffer": 0,
+			"byteLength": 3024,
+			"byteOffset": 522888,
+			"target": 34963
+		}
+	],
+	"samplers": [
+		{
+			"magFilter": 9729,
+			"minFilter": 9987
+		}
+	],
+	"buffers": [
+		{
+			"byteLength": 525912,
+			"uri": "curtain.bin"
+		}
+	]
+}

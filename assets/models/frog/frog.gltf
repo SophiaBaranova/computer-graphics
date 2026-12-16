@@ -1,0 +1,144 @@
+{
+	"asset": {
+		"generator": "Khronos glTF Blender I/O v5.3.43",
+		"version": "2.0"
+	},
+	"extensionsUsed": [
+		"KHR_materials_specular"
+	],
+	"scene": 0,
+	"scenes": [
+		{
+			"name": "Scene",
+			"nodes": [
+				0
+			]
+		}
+	],
+	"nodes": [
+		{
+			"mesh": 0,
+			"name": "Sketchfab_Frog_Statuette_01_0"
+		}
+	],
+	"materials": [
+		{
+			"doubleSided": true,
+			"extensions": {
+				"KHR_materials_specular": {
+					"specularFactor": 0.4000000059604645
+				}
+			},
+			"name": "Frog_Statuette_01",
+			"pbrMetallicRoughness": {
+				"baseColorTexture": {
+					"index": 0
+				},
+				"metallicFactor": 0
+			}
+		}
+	],
+	"meshes": [
+		{
+			"name": "Sketchfab_Frog_Statuette_01_0",
+			"primitives": [
+				{
+					"attributes": {
+						"POSITION": 0,
+						"NORMAL": 1,
+						"TEXCOORD_0": 2
+					},
+					"indices": 3,
+					"material": 0
+				}
+			]
+		}
+	],
+	"textures": [
+		{
+			"sampler": 0,
+			"source": 0
+		}
+	],
+	"images": [
+		{
+			"mimeType": "image/jpeg",
+			"name": "Image_0",
+			"uri": "Image_0.jpg"
+		}
+	],
+	"accessors": [
+		{
+			"bufferView": 0,
+			"componentType": 5126,
+			"count": 10225,
+			"max": [
+				0.07958706468343735,
+				0.1979663223028183,
+				0.058043207973241806
+			],
+			"min": [
+				-0.07958706468343735,
+				-2.0123052308917977e-06,
+				-0.058043207973241806
+			],
+			"type": "VEC3"
+		},
+		{
+			"bufferView": 1,
+			"componentType": 5126,
+			"count": 10225,
+			"type": "VEC3"
+		},
+		{
+			"bufferView": 2,
+			"componentType": 5126,
+			"count": 10225,
+			"type": "VEC2"
+		},
+		{
+			"bufferView": 3,
+			"componentType": 5123,
+			"count": 57132,
+			"type": "SCALAR"
+		}
+	],
+	"bufferViews": [
+		{
+			"buffer": 0,
+			"byteLength": 122700,
+			"byteOffset": 0,
+			"target": 34962
+		},
+		{
+			"buffer": 0,
+			"byteLength": 122700,
+			"byteOffset": 122700,
+			"target": 34962
+		},
+		{
+			"buffer": 0,
+			"byteLength": 81800,
+			"byteOffset": 245400,
+			"target": 34962
+		},
+		{
+			"buffer": 0,
+			"byteLength": 114264,
+			"byteOffset": 327200,
+			"target": 34963
+		}
+	],
+	"samplers": [
+		{
+			"magFilter": 9729,
+			"minFilter": 9987
+		}
+	],
+	"buffers": [
+		{
+			"byteLength": 441464,
+			"uri": "frog.bin"
+		}
+	]
+}

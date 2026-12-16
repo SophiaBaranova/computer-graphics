@@ -1,0 +1,11 @@
+# Build output (CMake on Linux; Visual Studio "Open Folder" uses out/)
+build/
+out/
+/VirtualRoom
+/VirtualRoom.exe
+/VirtualRoom.pdb
+
+# IDE files
+.vs/
+.vscode/
+.idea/
